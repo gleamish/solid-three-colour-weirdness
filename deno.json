@@ -1,0 +1,33 @@
+{
+  "nodeModulesDir": "auto",
+  "workspace": [
+    "app",
+    "solid-three"
+  ],
+  "tasks": {
+    "dev": "deno test --allow-read --watch",
+    "test": "deno test --allow-read"
+  },
+  "importMap": "./import_map.json",
+  "fmt": {
+    "useTabs": false,
+    "lineWidth": 160,
+    "indentWidth": 2,
+    "semiColons": false,
+    "singleQuote": false,
+    "proseWrap": "always",
+    "quoteProps": "asNeeded",
+    "trailingCommas": "onlyMultiLine",
+    "bracePosition": "sameLine",
+    "useBraces": "whenNotSingleLine",
+    "jsx.bracketPosition": "sameLine",
+    "jsx.multiLineParens": "prefer",
+    "spaceAround": false,
+    "spaceSurroundingProperties": false,
+    "exclude": [
+      "**/*.svg",
+      "**/*.env*",
+      "solid-three/*"
+    ]
+  }
+}

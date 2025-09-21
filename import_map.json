@@ -1,0 +1,33 @@
+{
+  "imports": {
+    "clsx": "npm:clsx@^2.1.1",
+    "corvu": "npm:corvu@^0.7.2",
+    "@babel/core": "npm:@babel/core@^7.28.0",
+    "@babel/plugin-proposal-pipeline-operator": "npm:@babel/plugin-proposal-pipeline-operator@^7.27.1",
+    "@babel/plugin-syntax-typescript": "npm:@babel/plugin-syntax-typescript@^7.27.1",
+    "@codemirror/lang-rust": "npm:@codemirror/lang-rust@^6.0.2",
+    "@corvu/drawer": "npm:@corvu/drawer@^0.2.4",
+    "@corvu/resizable": "npm:@corvu/resizable@^0.2.5",
+    "@corvu/tailwind": "npm:@corvu/tailwind@^0.1.7",
+    "@deno/vite-plugin": "npm:@deno/vite-plugin@^1.0.5",
+    "@luca/esbuild-deno-loader": "jsr:@luca/esbuild-deno-loader@^0.11.1",
+    "@solid-primitives/memo": "npm:@solid-primitives/memo@^1.4.3",
+    "@solid-primitives/storage": "npm:@solid-primitives/storage@^4.3.3",
+    "@solid-primitives/utils": "npm:@solid-primitives/utils@^6.3.2",
+    "@std/path": "jsr:@std/path@^1.1.1",
+    "@types/node": "npm:@types/node@^24.1.0",
+    "solid-devtools": "npm:solid-devtools@^0.34.3",
+    "solid-devtools/vite": "npm:solid-devtools/@^0.34.3/vite",
+    "solid-js": "npm:solid-js@^1.9.7",
+    "three": "npm:three@0.179.1",
+    "three-stdlib": "npm:three-stdlib@^2.29.6",
+    "ts-pattern": "npm:ts-pattern@^5.8.0",
+    "vite": "npm:rolldown-vite@^7.0.11",
+    "vite-plugin-comlink": "npm:vite-plugin-comlink@^5.1.0",
+    "vite-plugin-glsl": "npm:vite-plugin-glsl@^1.5.1",
+    "vite-plugin-solid": "npm:vite-plugin-solid@^2.11.7",
+    "vite-plugin-swc": "npm:vite-plugin-swc@^0.0.2",
+    "vite-plugin-top-level-await": "npm:vite-plugin-top-level-await@^1.6.0",
+    "vite-plugin-wasm": "npm:vite-plugin-wasm@^3.5.0"
+  }
+}

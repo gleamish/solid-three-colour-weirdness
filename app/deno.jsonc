@@ -1,0 +1,22 @@
+{
+  "tasks": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview --port 5173"
+  },
+  "compilerOptions": {
+    "checkJs": true,
+    "skipLibCheck": true,
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable",
+      "DOM.AsyncIterable",
+      "deno.window",
+      "deno.ns"
+    ],
+    "target": "ESNext",
+    "jsx": "preserve",
+    "jsxImportSource": "solid-js"
+  }
+}
